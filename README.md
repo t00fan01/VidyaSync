@@ -252,5 +252,5 @@ Final user-facing intelligence
 
 
 <div align="center">
-  Made by Team Lemon</a>
+  Made by Team Lemon!</a>
 </div>
